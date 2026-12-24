@@ -1,0 +1,491 @@
+{
+  "counts": {
+    "train": 4814,
+    "val": 650,
+    "test": 1473
+  },
+  "models": {
+    "real_only": {
+      "C": 10,
+      "threshold": 0.5679,
+      "trained_on": 2478,
+      "validation_ap": 0.7945,
+      "test": {
+        "real": {
+          "messages": 1000,
+          "scams": 500,
+          "precision": 0.9389,
+          "recall": 0.892,
+          "f1": 0.9149,
+          "false_alarm_rate": 0.058,
+          "roc_auc": 0.9787,
+          "average_precision": 0.9767,
+          "f1_95ci": [
+            0.8957,
+            0.933
+          ]
+        },
+        "ai": {
+          "messages": 473,
+          "scams": 222,
+          "precision": 0.5949,
+          "recall": 0.8333,
+          "f1": 0.6942,
+          "false_alarm_rate": 0.502,
+          "roc_auc": 0.7216,
+          "average_precision": 0.649,
+          "f1_95ci": [
+            0.6476,
+            0.7399
+          ]
+        },
+        "source indian:ai": {
+          "messages": 243,
+          "scams": 112,
+          "precision": 0.5789,
+          "recall": 0.8839,
+          "f1": 0.6996,
+          "false_alarm_rate": 0.5496,
+          "roc_auc": 0.7261,
+          "average_precision": 0.6407
+        },
+        "source kavach:ai": {
+          "messages": 230,
+          "scams": 110,
+          "precision": 0.6143,
+          "recall": 0.7818,
+          "f1": 0.688,
+          "false_alarm_rate": 0.45,
+          "roc_auc": 0.723,
+          "average_precision": 0.6683
+        },
+        "source kavach:imc2025": {
+          "messages": 539,
+          "scams": 459,
+          "precision": 0.949,
+          "recall": 0.8911,
+          "f1": 0.9191,
+          "false_alarm_rate": 0.275,
+          "roc_auc": 0.9104,
+          "average_precision": 0.9807
+        },
+        "source kavach:mishra_soni": {
+          "messages": 409,
+          "scams": 7,
+          "precision": 0.4167,
+          "recall": 0.7143,
+          "f1": 0.5263,
+          "false_alarm_rate": 0.0174,
+          "roc_auc": 0.973,
+          "average_precision": 0.6785
+        },
+        "source kavach:ncsu": {
+          "messages": 52,
+          "scams": 34,
+          "precision": 1.0,
+          "recall": 0.9412,
+          "f1": 0.9697,
+          "false_alarm_rate": 0.0,
+          "roc_auc": 1.0,
+          "average_precision": 1.0
+        },
+        "ai language bn_en": {
+          "messages": 20,
+          "scams": 13,
+          "precision": 0.7857,
+          "recall": 0.8462,
+          "f1": 0.8148,
+          "false_alarm_rate": 0.4286,
+          "roc_auc": 0.7802,
+          "average_precision": 0.8634
+        },
+        "ai language english": {
+          "messages": 38,
+          "scams": 16,
+          "precision": 0.5,
+          "recall": 0.875,
+          "f1": 0.6364,
+          "false_alarm_rate": 0.6364,
+          "roc_auc": 0.7301,
+          "average_precision": 0.6312
+        },
+        "ai language hindi": {
+          "messages": 50,
+          "scams": 22,
+          "precision": 0.6087,
+          "recall": 0.6364,
+          "f1": 0.6222,
+          "false_alarm_rate": 0.3214,
+          "roc_auc": 0.6867,
+          "average_precision": 0.671
+        },
+        "ai language hinglish": {
+          "messages": 214,
+          "scams": 101,
+          "precision": 0.5921,
+          "recall": 0.8911,
+          "f1": 0.7115,
+          "false_alarm_rate": 0.5487,
+          "roc_auc": 0.7155,
+          "average_precision": 0.663
+        },
+        "ai language mr_en": {
+          "messages": 24,
+          "scams": 11,
+          "precision": 0.6429,
+          "recall": 0.8182,
+          "f1": 0.72,
+          "false_alarm_rate": 0.3846,
+          "roc_auc": 0.7063,
+          "average_precision": 0.7212
+        },
+        "ai language ta_en": {
+          "messages": 12,
+          "scams": 8,
+          "precision": 0.7,
+          "recall": 0.875,
+          "f1": 0.7778,
+          "false_alarm_rate": 0.75,
+          "roc_auc": 0.875,
+          "average_precision": 0.9503
+        },
+        "ai language tamil": {
+          "messages": 20,
+          "scams": 10,
+          "precision": 0.5385,
+          "recall": 0.7,
+          "f1": 0.6087,
+          "false_alarm_rate": 0.6,
+          "roc_auc": 0.72,
+          "average_precision": 0.7808
+        },
+        "ai language tanglish": {
+          "messages": 75,
+          "scams": 35,
+          "precision": 0.6136,
+          "recall": 0.7714,
+          "f1": 0.6835,
+          "false_alarm_rate": 0.425,
+          "roc_auc": 0.755,
+          "average_precision": 0.689
+        },
+        "ai language te_en": {
+          "messages": 20,
+          "scams": 6,
+          "precision": 0.4615,
+          "recall": 1.0,
+          "f1": 0.6316,
+          "false_alarm_rate": 0.5,
+          "roc_auc": 0.619,
+          "average_precision": 0.3785
+        }
+      }
+    },
+    "real_and_ai": {
+      "C": 10,
+      "threshold": 0.3884,
+      "trained_on": 4814,
+      "validation_ap": 0.9663,
+      "test": {
+        "real": {
+          "messages": 1000,
+          "scams": 500,
+          "precision": 0.9014,
+          "recall": 0.914,
+          "f1": 0.9076,
+          "false_alarm_rate": 0.1,
+          "roc_auc": 0.9715,
+          "average_precision": 0.9717,
+          "f1_95ci": [
+            0.8887,
+            0.9255
+          ]
+        },
+        "ai": {
+          "messages": 473,
+          "scams": 222,
+          "precision": 0.8627,
+          "recall": 0.991,
+          "f1": 0.9224,
+          "false_alarm_rate": 0.1394,
+          "roc_auc": 0.9818,
+          "average_precision": 0.9748,
+          "f1_95ci": [
+            0.8957,
+            0.9455
+          ]
+        },
+        "source indian:ai": {
+          "messages": 243,
+          "scams": 112,
+          "precision": 0.9098,
+          "recall": 0.9911,
+          "f1": 0.9487,
+          "false_alarm_rate": 0.084,
+          "roc_auc": 0.9862,
+          "average_precision": 0.9794
+        },
+        "source kavach:ai": {
+          "messages": 230,
+          "scams": 110,
+          "precision": 0.8195,
+          "recall": 0.9909,
+          "f1": 0.8971,
+          "false_alarm_rate": 0.2,
+          "roc_auc": 0.979,
+          "average_precision": 0.9724
+        },
+        "source kavach:imc2025": {
+          "messages": 539,
+          "scams": 459,
+          "precision": 0.931,
+          "recall": 0.9107,
+          "f1": 0.9207,
+          "false_alarm_rate": 0.3875,
+          "roc_auc": 0.8891,
+          "average_precision": 0.9781
+        },
+        "source kavach:mishra_soni": {
+          "messages": 409,
+          "scams": 7,
+          "precision": 0.25,
+          "recall": 0.8571,
+          "f1": 0.3871,
+          "false_alarm_rate": 0.0448,
+          "roc_auc": 0.9865,
+          "average_precision": 0.7552
+        },
+        "source kavach:ncsu": {
+          "messages": 52,
+          "scams": 34,
+          "precision": 0.9706,
+          "recall": 0.9706,
+          "f1": 0.9706,
+          "false_alarm_rate": 0.0556,
+          "roc_auc": 0.9951,
+          "average_precision": 0.9975
+        },
+        "ai language bn_en": {
+          "messages": 20,
+          "scams": 13,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "false_alarm_rate": 0.0,
+          "roc_auc": 1.0,
+          "average_precision": 1.0
+        },
+        "ai language english": {
+          "messages": 38,
+          "scams": 16,
+          "precision": 0.7273,
+          "recall": 1.0,
+          "f1": 0.8421,
+          "false_alarm_rate": 0.2727,
+          "roc_auc": 0.9489,
+          "average_precision": 0.9275
+        },
+        "ai language hindi": {
+          "messages": 50,
+          "scams": 22,
+          "precision": 0.9545,
+          "recall": 0.9545,
+          "f1": 0.9545,
+          "false_alarm_rate": 0.0357,
+          "roc_auc": 0.9773,
+          "average_precision": 0.9684
+        },
+        "ai language hinglish": {
+          "messages": 214,
+          "scams": 101,
+          "precision": 0.8929,
+          "recall": 0.9901,
+          "f1": 0.939,
+          "false_alarm_rate": 0.1062,
+          "roc_auc": 0.9861,
+          "average_precision": 0.9833
+        },
+        "ai language mr_en": {
+          "messages": 24,
+          "scams": 11,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "false_alarm_rate": 0.0,
+          "roc_auc": 1.0,
+          "average_precision": 1.0
+        },
+        "ai language ta_en": {
+          "messages": 12,
+          "scams": 8,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "false_alarm_rate": 0.0,
+          "roc_auc": 1.0,
+          "average_precision": 1.0
+        },
+        "ai language tamil": {
+          "messages": 20,
+          "scams": 10,
+          "precision": 0.6667,
+          "recall": 1.0,
+          "f1": 0.8,
+          "false_alarm_rate": 0.5,
+          "roc_auc": 1.0,
+          "average_precision": 1.0
+        },
+        "ai language tanglish": {
+          "messages": 75,
+          "scams": 35,
+          "precision": 0.7955,
+          "recall": 1.0,
+          "f1": 0.8861,
+          "false_alarm_rate": 0.225,
+          "roc_auc": 0.9829,
+          "average_precision": 0.9734
+        },
+        "ai language te_en": {
+          "messages": 20,
+          "scams": 6,
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1": 0.8571,
+          "false_alarm_rate": 0.1429,
+          "roc_auc": 0.9762,
+          "average_precision": 0.9583
+        }
+      }
+    }
+  },
+  "keyword_rule": {
+    "real": {
+      "messages": 1000,
+      "scams": 500,
+      "precision": 0.8766,
+      "recall": 0.682,
+      "f1": 0.7672,
+      "false_alarm_rate": 0.096
+    },
+    "ai": {
+      "messages": 473,
+      "scams": 222,
+      "precision": 0.6129,
+      "recall": 0.7703,
+      "f1": 0.6826,
+      "false_alarm_rate": 0.4303
+    },
+    "source indian:ai": {
+      "messages": 243,
+      "scams": 112,
+      "precision": 0.6159,
+      "recall": 0.7589,
+      "f1": 0.68,
+      "false_alarm_rate": 0.4046
+    },
+    "source kavach:ai": {
+      "messages": 230,
+      "scams": 110,
+      "precision": 0.6099,
+      "recall": 0.7818,
+      "f1": 0.6853,
+      "false_alarm_rate": 0.4583
+    },
+    "source kavach:imc2025": {
+      "messages": 539,
+      "scams": 459,
+      "precision": 0.8974,
+      "recall": 0.6667,
+      "f1": 0.765,
+      "false_alarm_rate": 0.4375
+    },
+    "source kavach:mishra_soni": {
+      "messages": 409,
+      "scams": 7,
+      "precision": 0.4286,
+      "recall": 0.8571,
+      "f1": 0.5714,
+      "false_alarm_rate": 0.0199
+    },
+    "source kavach:ncsu": {
+      "messages": 52,
+      "scams": 34,
+      "precision": 0.8529,
+      "recall": 0.8529,
+      "f1": 0.8529,
+      "false_alarm_rate": 0.2778
+    },
+    "ai language bn_en": {
+      "messages": 20,
+      "scams": 13,
+      "precision": 0.7778,
+      "recall": 0.5385,
+      "f1": 0.6364,
+      "false_alarm_rate": 0.2857
+    },
+    "ai language english": {
+      "messages": 38,
+      "scams": 16,
+      "precision": 0.5,
+      "recall": 0.75,
+      "f1": 0.6,
+      "false_alarm_rate": 0.5455
+    },
+    "ai language hindi": {
+      "messages": 50,
+      "scams": 22,
+      "precision": 0.6774,
+      "recall": 0.9545,
+      "f1": 0.7925,
+      "false_alarm_rate": 0.3571
+    },
+    "ai language hinglish": {
+      "messages": 214,
+      "scams": 101,
+      "precision": 0.5969,
+      "recall": 0.7624,
+      "f1": 0.6696,
+      "false_alarm_rate": 0.4602
+    },
+    "ai language mr_en": {
+      "messages": 24,
+      "scams": 11,
+      "precision": 0.75,
+      "recall": 0.8182,
+      "f1": 0.7826,
+      "false_alarm_rate": 0.2308
+    },
+    "ai language ta_en": {
+      "messages": 12,
+      "scams": 8,
+      "precision": 0.8571,
+      "recall": 0.75,
+      "f1": 0.8,
+      "false_alarm_rate": 0.25
+    },
+    "ai language tamil": {
+      "messages": 20,
+      "scams": 10,
+      "precision": 0.6429,
+      "recall": 0.9,
+      "f1": 0.75,
+      "false_alarm_rate": 0.5
+    },
+    "ai language tanglish": {
+      "messages": 75,
+      "scams": 35,
+      "precision": 0.6087,
+      "recall": 0.8,
+      "f1": 0.6914,
+      "false_alarm_rate": 0.45
+    },
+    "ai language te_en": {
+      "messages": 20,
+      "scams": 6,
+      "precision": 0.2857,
+      "recall": 0.3333,
+      "f1": 0.3077,
+      "false_alarm_rate": 0.3571
+    }
+  }
+}
